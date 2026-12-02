@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:active{
+            background-color: rgb(221, 221, 223);
+        }
+        input:focus{
+            border: 2px solid rgb(237, 6, 10);
+        }
+        input:valid{
+            background-color: re;
+        }
+        input:invalid{
+            background-color: rgb(255, 0, 0);
+        }
+        p:first-child{
+            background-color: rgba(24, 147, 34, 0.631);
+        }
+        p:nth-child(even){
+            background-color: rgba(146, 155, 17, 0.464);
+        }   
+        p::first-letter{
+            font-size: 30px;
+        }
+        h1::first-line{
+            content: "😌";
+        }
+        h1::before{
+            content: " 👨🏻‍🍳👨🏻‍💻"; 
+        }
+        h1::after{
+            content: "👨🏻‍💻👨🏻‍🍳";
+        }
+        li::marker{
+            content: "👉🏻";
+        }
+        li:hover::marker{
+            content: "👈🏻";
+        }
+        
+    </style>
+</head>
+<body>
+    <ul>
+        <li>lorem</li>
+        <li>rem</li>
+        <li>psum</li>
+    </ul>   
+
+    <h2>Welcome</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+
+    <input type="text">
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>   
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>   
+    </div>
+</body>
+</html>
